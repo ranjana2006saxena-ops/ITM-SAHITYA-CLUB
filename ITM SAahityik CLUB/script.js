@@ -167,11 +167,11 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // Play only once per browser tab session
-    if (sessionStorage.getItem("saahityikIntroPlayed")) {
-        return;
-    }
+   if (sessionStorage.getItem("saahityikIntroPlayed_v2")) {
+    return;
+}
 
-    sessionStorage.setItem("saahityikIntroPlayed", "true");
+sessionStorage.setItem("saahityikIntroPlayed_v2", "true");
 
     // Create intro overlay
     const overlay = document.createElement("div");
@@ -182,7 +182,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <div class="intro-content">
 
             <img
-                src="Images/saahityik-logo.png"
+             src="images/saahityik-logo.png"
                 alt="SAahityik Literary Club Logo"
                 class="intro-logo"
             >
